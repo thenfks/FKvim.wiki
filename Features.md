@@ -7,8 +7,9 @@
 
 ## 🎨 UI & Theme
 
-> A polished interface, with style and focus.
+<img width="1709" alt="image" src="https://github.com/user-attachments/assets/68dd0256-2c5c-4219-99c1-0fb3dfa8fa3f" />
 
+>A polished interface, with style and focus.
 
 - **Catppuccin Mocha Theme**: Soft contrast and elegant hues for extended coding sessions.
 - **Transparent Background**: Integrates beautifully with your terminal.
@@ -21,6 +22,7 @@
 ---
 
 ## 🔌 Plugin System
+<img width="1480" alt="image" src="https://github.com/user-attachments/assets/fc08703b-0897-4bc7-8e7e-9c79d99efb0f" />
 
 > Powered by [lazy.nvim](https://github.com/folke/lazy.nvim) — ultra fast plugin management.
 
@@ -29,7 +31,8 @@
 - Plugins are categorized (UI, LSP, Git, Tools, etc.) for easy extensibility.
 - Auto updates via `:Lazy update` with visual progress.
 
-Built-in Plugins:
+### Built-in Plugins:
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/0c44fa84-6469-420e-ad15-707b3226927d" />
 - `Telescope` – Fuzzy finder with file, project, and symbol support
 - `neo-tree` – Icon-powered file explorer with git indicators
 - `nvim-cmp` – Completion engine with LSP, buffer, path, and snippet sources
@@ -71,6 +74,7 @@ FKvim provides sensible defaults plus plugin-friendly keymaps.
 ---
 
 ## 🧠 Smart Editing
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/928cd9a2-3bbc-436d-a5dd-65ffbcbd48ce" />
 
 > FKvim adapts to your workflow.
 
@@ -85,7 +89,7 @@ FKvim provides sensible defaults plus plugin-friendly keymaps.
 ## 🧩 Fully Modular & Hackable
 
 FKvim is split into logical modules:
-
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/00ce9dc9-8c6e-4d30-86c2-71ebbe5b9460" />
 ```text
 ├── fk_plugins/
 │   ├── fkcore/     → Core features (statusline, LSP, completion)
