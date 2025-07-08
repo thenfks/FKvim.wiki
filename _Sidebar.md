@@ -1,26 +1,23 @@
-# 📚 FKvim Docs
+[🏠 Home](Home)
 
-## 🏠 [Home](Home)
+**Getting Started**
+&nbsp;&nbsp;&nbsp;&nbsp;• [Installation](Getting-Started/Installation)  
+&nbsp;&nbsp;&nbsp;&nbsp;• [Requirements](Getting-Started/Requirements)
 
-## 🚀 Getting Started
-- [Installation](Getting-Started/Installation)
-- [Requirements](Getting-Started/Requirements)
+**Features**
+&nbsp;&nbsp;&nbsp;&nbsp;• [UI & Theme](Features/UI-&-Theme)  
+&nbsp;&nbsp;&nbsp;&nbsp;• [Plugins](Features/Plugins)  
+&nbsp;&nbsp;&nbsp;&nbsp;• [Keybindings](Features/Keybindings)
 
-## 🌟 Features
-- [UI & Theme](Features/UI-&-Theme)
-- [Plugins](Features/Plugins)
-- [Keybindings](Features/Keybindings)
+**Configuration**
+&nbsp;&nbsp;&nbsp;&nbsp;• [Customizing FKvim](Configuration/Customizing-FKvim)  
+&nbsp;&nbsp;&nbsp;&nbsp;• [Add Your Own Plugins](Configuration/Add-Your-Own-Plugins)  
+&nbsp;&nbsp;&nbsp;&nbsp;• [Troubleshooting](Configuration/Troubleshooting)
 
-## ⚙️ Configuration
-- [Customizing FKvim](Configuration/Customizing-FKvim)
-- [Add Your Own Plugins](Configuration/Add-Your-Own-Plugins)
-- [Troubleshooting](Configuration/Troubleshooting)
+**Advanced Usage**
+&nbsp;&nbsp;&nbsp;&nbsp;• [Plugin Development](Advanced-Usage/Plugin-Development)  
+&nbsp;&nbsp;&nbsp;&nbsp;• [Lazy.nvim Integration](Advanced-Usage/Lazy.nvim-Integration)  
+&nbsp;&nbsp;&nbsp;&nbsp;• [Noice & Notify Setup](Advanced-Usage/Noice-&-Notify-Setup)
 
-## 🧠 Advanced Usage
-- [Plugin Development](Advanced-Usage/Plugin-Development)
-- [Lazy.nvim Integration](Advanced-Usage/Lazy.nvim-Integration)
-- [Noice & Notify Setup](Advanced-Usage/Noice-&-Notify-Setup)
-
-## 🤝 [Contributing](Contributing)
-
-## ❓ [FAQ](FAQ)
+**[🤝 Contributing](Contributing)**  
+**[❓ FAQ](FAQ)**
