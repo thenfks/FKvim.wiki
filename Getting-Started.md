@@ -80,20 +80,28 @@ The plugins will auto-install on first launch. 🚀
 ## Removing Fkvim
 
 ### For Mac/Linux 
+
 ```shell
 rm -rf ~/.config/nvim
 rm -rf ~/.local/state/nvim
 rm -rf ~/.local/share/nvim
 ```
 ### Flatpak (linux)
+
+```shell
 rm -rf ~/.var/app/io.neovim.nvim/config/nvim
 rm -rf ~/.var/app/io.neovim.nvim/data/nvim
 rm -rf ~/.var/app/io.neovim.nvim/.local/state/nvim
-
+```
 ### Windows CMD
+
+```shell
 rd -r ~\AppData\Local\nvim
 rd -r ~\AppData\Local\nvim-data
-
+```
 ### Windows PowerShell
+
+```shell
 rm -Force ~\AppData\Local\nvim
 rm -Force ~\AppData\Local\nvim-data
+```shell
